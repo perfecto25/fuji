@@ -1,0 +1,22 @@
+[package]
+name = "fuji"
+version = "0.1.0"
+edition = "2021"
+description = "Fuji - A lightweight, high-performance web browser"
+
+[dependencies]
+gtk = "0.18"
+gdk = "0.18"
+webkit2gtk = { version = "2.0", features = ["v2_40"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "6"
+url = "2"
+chrono = { version = "0.4", features = ["serde"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
