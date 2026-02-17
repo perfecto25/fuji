@@ -196,6 +196,7 @@ dependencies = [
 name = "fuji"
 version = "0.1.0"
 dependencies = [
+ "cairo-rs",
  "chrono",
  "dirs",
  "gdk",

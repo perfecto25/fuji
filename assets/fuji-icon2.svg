@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <!-- Sky gradient -->
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f3460"/>
+      <stop offset="100%" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <!-- Mountain body gradient -->
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4a6fa5"/>
+      <stop offset="60%" stop-color="#2d4a7a"/>
+      <stop offset="100%" stop-color="#16213e"/>
+    </linearGradient>
+    <!-- Snow cap gradient -->
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cde0f2"/>
+    </linearGradient>
+    <!-- Sun glow -->
+    <radialGradient id="sunglow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#e94560" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#e94560" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#e94560" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="128" cy="128" r="124" fill="url(#sky)" stroke="#0f3460" stroke-width="4"/>
+
+  <!-- Sun/moon glow behind mountain -->
+  <circle cx="128" cy="88" r="44" fill="url(#sunglow)"/>
+  <!-- Sun disc -->
+  <circle cx="128" cy="88" r="22" fill="#e94560"/>
+
+  <!-- Mountain body -->
+  <polygon points="128,62 38,210 218,210" fill="url(#mountain)"/>
+
+  <!-- Snow cap -->
+  <polygon points="128,62 98,112 118,104 128,116 138,104 158,112" fill="url(#snow)"/>
+
+  <!-- Snow streaks on slopes -->
+  <polygon points="108,108 96,132 104,128 112,140 118,104" fill="url(#snow)" opacity="0.3"/>
+  <polygon points="148,108 160,132 152,128 144,140 138,104" fill="url(#snow)" opacity="0.3"/>
+
+  <!-- Subtle cloud wisps -->
+  <ellipse cx="72" cy="150" rx="32" ry="6" fill="white" opacity="0.15"/>
+  <ellipse cx="188" cy="140" rx="28" ry="5" fill="white" opacity="0.12"/>
+  <ellipse cx="128" cy="165" rx="40" ry="5" fill="white" opacity="0.08"/>
+
+  <!-- Bottom ground/water reflection -->
+  <ellipse cx="128" cy="216" rx="80" ry="8" fill="#0f3460" opacity="0.5"/>
+</svg>

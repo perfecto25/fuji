@@ -45,6 +45,7 @@ impl Tab {
         close_button.style_context().add_class("tab-close");
 
         let container = gtk::Box::new(gtk::Orientation::Horizontal, 4);
+        container.add_events(gdk::EventMask::BUTTON_PRESS_MASK);
         if private {
             let icon = gtk::Label::new(Some("[P]"));
             container.pack_start(&icon, false, false, 0);
